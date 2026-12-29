@@ -1,6 +1,6 @@
 # Lisbon Chair Shop
 
-**[🌐 View Live Demo](https://lisbon-chair-shop-mrvx.netlify.app/)**
+**[🌐 View Live Demo](https://kashaf-shaikh.github.io/lisbon-chair-shop/)**
 
 A simple and responsive chair shop landing page built using HTML and CSS.
 
