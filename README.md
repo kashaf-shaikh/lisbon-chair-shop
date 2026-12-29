@@ -2,6 +2,8 @@
 
 **[🌐 View Live Demo](https://kashaf-shaikh.github.io/lisbon-chair-shop/)**
 
+> **Note:** If Chrome shows a "Dangerous site" warning, this is a frontend practice project and is not a real shopping website. Please don't enter any personal or payment details.
+
 A simple and responsive chair shop landing page built using HTML and CSS.
 
 ## About the Project
